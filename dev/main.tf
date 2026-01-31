@@ -22,7 +22,7 @@ module "subnet" {
 module "pip" {
   depends_on = [module.subnet]
   source     = "../module/azurerm_pip_4"
-  PIP001       = var.PIP001
+  pip001       = var.pip001
 }
 module "vm" {
   depends_on = [module.subnet, module.pip]

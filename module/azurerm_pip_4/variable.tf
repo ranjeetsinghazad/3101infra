@@ -1,4 +1,4 @@
-variable "PIP001" {
+variable "pip001" {
     type = map(object({
       name = string
       location = string

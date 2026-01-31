@@ -5,7 +5,7 @@ resource "azurerm_network_interface" "vm1" {
 
   ip_configuration {
     public_ip_address_id = data.azurerm_public_ip.public_data.id
-    name                          = "PIPrs1"
+    name                          = "piprs1"
     subnet_id                     = data.azurerm_subnet.subnet1.id
     private_ip_address_allocation = "Dynamic"
   }
@@ -36,7 +36,7 @@ resource "azurerm_linux_virtual_machine" "vms" {
   }
 }
 data "azurerm_public_ip" "public_data" {
-  name                = "PIPrs1"
+  name                = "piprs1"
   resource_group_name = "rg_ranjeet2"
 }
 
